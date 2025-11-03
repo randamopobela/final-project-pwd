@@ -1,0 +1,43 @@
+{
+    "name": "api",
+    "version": "1.0.0",
+    "description": "E-Commerce API",
+    "license": "ISC",
+    "author": "",
+    "keywords": [],
+    "type": "commonjs",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \\\"Error: no test specified\\\" && exit 1",
+        "dev": "nodemon --files src/index.ts",
+        "prisma:migrate": "dotenv -e .env.local -- npx prisma migrate dev",
+        "prisma:reset": "dotenv -e .env.local -- npx prisma migrate reset",
+        "prisma:push": "dotenv -e .env.local -- npx prisma db push",
+        "prisma:generate": "npx prisma generate",
+        "start": "node dist/index.js",
+        "studio": "npx prisma studio",
+        "build": "tsc"
+    },
+    "dependencies": {
+        "@prisma/client": "^6.18.0",
+        "bcrypt": "^6.0.0",
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.3",
+        "express": "^5.1.0",
+        "jsonwebtoken": "^9.0.2",
+        "multer": "^2.0.2",
+        "nodemailer": "^7.0.10",
+        "prisma": "^6.18.0"
+    },
+    "devDependencies": {
+        "@types/bcrypt": "^6.0.0",
+        "@types/cors": "^2.8.19",
+        "@types/express": "^5.0.5",
+        "@types/jsonwebtoken": "^9.0.10",
+        "@types/multer": "^2.0.0",
+        "@types/nodemailer": "^7.0.3",
+        "nodemon": "^3.1.10",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.9.3"
+    }
+}
